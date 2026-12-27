@@ -1,0 +1,37 @@
+{
+  "name": "world-flight-routes-199",
+  "version": "1.0.0",
+  "description": "Curated CC BY 4.0 dataset of 199 global aviation hub cities with IATA codes, WGS-84 coordinates, and zero-dependency great-circle spherical route utilities.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.mjs"
+    },
+    "./data/csv": "./data/world-cities-iata-199.csv",
+    "./data/json": "./data/world-cities-iata-199.json"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "aviation",
+    "iata",
+    "cities",
+    "great-circle",
+    "haversine",
+    "flight-routes",
+    "geospatial",
+    "dataset",
+    "geojson",
+    "map-animation"
+  ],
+  "license": "MIT",
+  "homepage": "https://animcut.com/3d-map-animation-maker",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hongcsd/world-flight-routes-199.git"
+  }
+}

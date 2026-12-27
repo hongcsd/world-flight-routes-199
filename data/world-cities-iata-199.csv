@@ -1,0 +1,200 @@
+city,iata,country,region,latitude,longitude
+Abu Dhabi,AUH,UAE,Middle East & Africa,24.45,54.37
+Accra,ACC,Ghana,Middle East & Africa,5.6,-0.19
+Addis Ababa,ADD,Ethiopia,Middle East & Africa,9.01,38.75
+Adelaide,ADL,Australia,Oceania,-34.93,138.6
+Algiers,ALG,Algeria,Middle East & Africa,36.75,3.06
+Almaty,ALA,Kazakhstan,Asia,43.24,76.89
+Amman,AMM,Jordan,Middle East & Africa,31.95,35.93
+Amsterdam,AMS,Netherlands,Europe,52.37,4.9
+Anchorage,ANC,United States,Americas,61.22,-149.9
+Athens,ATH,Greece,Europe,37.98,23.73
+Atlanta,ATL,United States,Americas,33.75,-84.39
+Auckland,AKL,New Zealand,Oceania,-36.85,174.76
+Austin,AUS,United States,Americas,30.27,-97.74
+Baku,GYD,Azerbaijan,Asia,40.41,49.87
+Bali,DPS,Indonesia,Asia,-8.65,115.19
+Bangkok,BKK,Thailand,Asia,13.75,100.5
+Barcelona,BCN,Spain,Europe,41.39,2.17
+Beijing,PEK,China,Asia,39.9,116.41
+Beirut,BEY,Lebanon,Middle East & Africa,33.89,35.5
+Belgrade,BEG,Serbia,Europe,44.82,20.46
+Bengaluru,BLR,India,Asia,12.97,77.59
+Berlin,BER,Germany,Europe,52.52,13.41
+Bogotá,BOG,Colombia,Americas,4.71,-74.07
+Boston,BOS,United States,Americas,42.36,-71.06
+Brisbane,BNE,Australia,Oceania,-27.47,153.03
+Brussels,BRU,Belgium,Europe,50.85,4.35
+Bucharest,OTP,Romania,Europe,44.43,26.1
+Budapest,BUD,Hungary,Europe,47.5,19.04
+Buenos Aires,EZE,Argentina,Americas,-34.6,-58.38
+Busan,PUS,South Korea,Asia,35.18,129.08
+Cairo,CAI,Egypt,Middle East & Africa,30.04,31.24
+Calgary,YYC,Canada,Americas,51.05,-114.07
+Canberra,CBR,Australia,Oceania,-35.28,149.13
+Cancun,CUN,Mexico,Americas,21.16,-86.85
+Cape Town,CPT,South Africa,Middle East & Africa,-33.92,18.42
+Casablanca,CMN,Morocco,Middle East & Africa,33.57,-7.59
+Cebu,CEB,Philippines,Asia,10.32,123.89
+Chengdu,TFU,China,Asia,30.57,104.07
+Chennai,MAA,India,Asia,13.08,80.27
+Chiang Mai,CNX,Thailand,Asia,18.79,98.98
+Chicago,ORD,United States,Americas,41.88,-87.63
+Chongqing,CKG,China,Asia,29.56,106.55
+Christchurch,CHC,New Zealand,Oceania,-43.53,172.64
+Colombo,CMB,Sri Lanka,Asia,6.93,79.86
+Copenhagen,CPH,Denmark,Europe,55.68,12.57
+Cusco,CUZ,Peru,Americas,-13.53,-71.97
+Da Nang,DAD,Vietnam,Asia,16.05,108.2
+Dakar,DKR,Senegal,Middle East & Africa,14.72,-17.45
+Dallas,DFW,United States,Americas,32.78,-96.8
+Delhi,DEL,India,Asia,28.61,77.21
+Denver,DEN,United States,Americas,39.74,-104.99
+Detroit,DTW,United States,Americas,42.33,-83.05
+Dhaka,DAC,Bangladesh,Asia,23.81,90.41
+Doha,DOH,Qatar,Middle East & Africa,25.29,51.53
+Dubai,DXB,UAE,Middle East & Africa,25.2,55.27
+Dublin,DUB,Ireland,Europe,53.35,-6.26
+Edinburgh,EDI,United Kingdom,Europe,55.95,-3.19
+Florence,FLR,Italy,Europe,43.77,11.25
+Frankfurt,FRA,Germany,Europe,50.11,8.68
+Fukuoka,FUK,Japan,Asia,33.59,130.4
+Geneva,GVA,Switzerland,Europe,46.2,6.14
+Goa,GOI,India,Asia,15.49,73.83
+Guadalajara,GDL,Mexico,Americas,20.66,-103.35
+Guangzhou,CAN,China,Asia,23.13,113.26
+Hamburg,HAM,Germany,Europe,53.55,9.99
+Hangzhou,HGH,China,Asia,30.27,120.16
+Hanoi,HAN,Vietnam,Asia,21.03,105.83
+Harbin,HRB,China,Asia,45.75,126.64
+Havana,HAV,Cuba,Americas,23.11,-82.36
+Helsinki,HEL,Finland,Europe,60.17,24.94
+Ho Chi Minh City,SGN,Vietnam,Asia,10.82,106.63
+Hong Kong,HKG,China,Asia,22.32,114.17
+Honolulu,HNL,United States,Americas,21.31,-157.86
+Houston,IAH,United States,Americas,29.76,-95.37
+Hyderabad,HYD,India,Asia,17.39,78.49
+Islamabad,ISB,Pakistan,Asia,33.68,73.05
+Istanbul,IST,Turkey,Europe,41.01,28.98
+Jaipur,JAI,India,Asia,26.91,75.79
+Jakarta,CGK,Indonesia,Asia,-6.21,106.85
+Jeddah,JED,Saudi Arabia,Middle East & Africa,21.49,39.17
+Jeju,CJU,South Korea,Asia,33.5,126.53
+Johannesburg,JNB,South Africa,Middle East & Africa,-26.2,28.05
+Kaohsiung,KHH,Taiwan,Asia,22.63,120.3
+Karachi,KHI,Pakistan,Asia,24.86,67.01
+Kathmandu,KTM,Nepal,Asia,27.72,85.32
+Kigali,KGL,Rwanda,Middle East & Africa,-1.94,30.06
+Kolkata,CCU,India,Asia,22.57,88.36
+Krakow,KRK,Poland,Europe,50.06,19.94
+Kuala Lumpur,KUL,Malaysia,Asia,3.14,101.69
+Kunming,KMG,China,Asia,25.04,102.71
+Kuwait City,KWI,Kuwait,Middle East & Africa,29.38,47.98
+La Paz,LPB,Bolivia,Americas,-16.5,-68.15
+Lagos,LOS,Nigeria,Middle East & Africa,6.52,3.38
+Lahore,LHE,Pakistan,Asia,31.52,74.36
+Las Vegas,LAS,United States,Americas,36.17,-115.14
+Lima,LIM,Peru,Americas,-12.05,-77.04
+Lisbon,LIS,Portugal,Europe,38.72,-9.14
+London,LHR,United Kingdom,Europe,51.51,-0.13
+Los Angeles,LAX,United States,Americas,34.05,-118.24
+Lyon,LYS,France,Europe,45.76,4.84
+Macau,MFM,China,Asia,22.2,113.54
+Madrid,MAD,Spain,Europe,40.42,-3.7
+Malé,MLE,Maldives,Asia,4.18,73.51
+Manchester,MAN,United Kingdom,Europe,53.48,-2.24
+Manila,MNL,Philippines,Asia,14.6,120.98
+Marrakech,RAK,Morocco,Middle East & Africa,31.63,-7.98
+Marseille,MRS,France,Europe,43.3,5.37
+Mauritius,MRU,Mauritius,Middle East & Africa,-20.16,57.55
+Medellín,MDE,Colombia,Americas,6.24,-75.56
+Melbourne,MEL,Australia,Oceania,-37.81,144.96
+Mexico City,MEX,Mexico,Americas,19.43,-99.13
+Miami,MIA,United States,Americas,25.76,-80.19
+Milan,MXP,Italy,Europe,45.46,9.19
+Minneapolis,MSP,United States,Americas,44.98,-93.27
+Monterrey,MTY,Mexico,Americas,25.69,-100.32
+Montevideo,MVD,Uruguay,Americas,-34.9,-56.16
+Montreal,YUL,Canada,Americas,45.5,-73.57
+Moscow,SVO,Russia,Europe,55.75,37.62
+Mumbai,BOM,India,Asia,19.08,72.88
+Munich,MUC,Germany,Europe,48.14,11.58
+Muscat,MCT,Oman,Middle East & Africa,23.59,58.41
+Nadi,NAN,Fiji,Oceania,-17.77,177.44
+Nagoya,NGO,Japan,Asia,35.18,136.91
+Nairobi,NBO,Kenya,Middle East & Africa,-1.29,36.82
+Nanjing,NKG,China,Asia,32.06,118.8
+Naples,NAP,Italy,Europe,40.85,14.27
+Nashville,BNA,United States,Americas,36.16,-86.78
+New Orleans,MSY,United States,Americas,29.95,-90.07
+New York,JFK,United States,Americas,40.71,-74.01
+Nice,NCE,France,Europe,43.71,7.26
+Okinawa,OKA,Japan,Asia,26.21,127.68
+Orlando,MCO,United States,Americas,28.54,-81.38
+Osaka,KIX,Japan,Asia,34.69,135.5
+Oslo,OSL,Norway,Europe,59.91,10.75
+Ottawa,YOW,Canada,Americas,45.42,-75.7
+Panama City,PTY,Panama,Americas,8.98,-79.52
+Paris,CDG,France,Europe,48.86,2.35
+Perth,PER,Australia,Oceania,-31.95,115.86
+Philadelphia,PHL,United States,Americas,39.95,-75.17
+Phnom Penh,PNH,Cambodia,Asia,11.56,104.92
+Phoenix,PHX,United States,Americas,33.45,-112.07
+Phuket,HKT,Thailand,Asia,7.88,98.39
+Portland,PDX,United States,Americas,45.52,-122.68
+Porto,OPO,Portugal,Europe,41.16,-8.63
+Prague,PRG,Czechia,Europe,50.08,14.44
+Qingdao,TAO,China,Asia,36.07,120.38
+Queenstown,ZQN,New Zealand,Oceania,-45.03,168.66
+Quito,UIO,Ecuador,Americas,-0.18,-78.47
+Rabat,RBA,Morocco,Middle East & Africa,34.02,-6.84
+Reykjavik,KEF,Iceland,Europe,64.15,-21.94
+Riga,RIX,Latvia,Europe,56.95,24.11
+Rio de Janeiro,GIG,Brazil,Americas,-22.91,-43.17
+Riyadh,RUH,Saudi Arabia,Middle East & Africa,24.71,46.68
+Rome,FCO,Italy,Europe,41.9,12.5
+Salt Lake City,SLC,United States,Americas,40.76,-111.89
+San Diego,SAN,United States,Americas,32.72,-117.16
+San Francisco,SFO,United States,Americas,37.77,-122.42
+San José,SJO,Costa Rica,Americas,9.93,-84.09
+San Juan,SJU,Puerto Rico,Americas,18.47,-66.11
+Santiago,SCL,Chile,Americas,-33.45,-70.67
+Santorini,JTR,Greece,Europe,36.39,25.46
+São Paulo,GRU,Brazil,Americas,-23.55,-46.63
+Sapporo,CTS,Japan,Asia,43.06,141.35
+Seattle,SEA,United States,Americas,47.61,-122.33
+Seoul,ICN,South Korea,Asia,37.57,126.98
+Seville,SVQ,Spain,Europe,37.39,-5.98
+Shanghai,PVG,China,Asia,31.23,121.47
+Shenzhen,SZX,China,Asia,22.54,114.06
+Singapore,SIN,Singapore,Asia,1.35,103.82
+Sofia,SOF,Bulgaria,Europe,42.7,23.32
+Stockholm,ARN,Sweden,Europe,59.33,18.07
+Surabaya,SUB,Indonesia,Asia,-7.25,112.75
+Sydney,SYD,Australia,Oceania,-33.87,151.21
+Tahiti,PPT,French Polynesia,Oceania,-17.53,-149.57
+Taipei,TPE,Taiwan,Asia,25.03,121.56
+Tallinn,TLL,Estonia,Europe,59.44,24.75
+Tashkent,TAS,Uzbekistan,Asia,41.3,69.24
+Tbilisi,TBS,Georgia,Asia,41.72,44.78
+Tel Aviv,TLV,Israel,Middle East & Africa,32.09,34.78
+Tianjin,TSN,China,Asia,39.08,117.2
+Tokyo,NRT,Japan,Asia,35.68,139.69
+Toronto,YYZ,Canada,Americas,43.65,-79.38
+Tunis,TUN,Tunisia,Middle East & Africa,36.81,10.18
+Urumqi,URC,China,Asia,43.83,87.62
+Vancouver,YVR,Canada,Americas,49.28,-123.12
+Venice,VCE,Italy,Europe,45.44,12.32
+Vienna,VIE,Austria,Europe,48.21,16.37
+Vilnius,VNO,Lithuania,Europe,54.69,25.28
+Warsaw,WAW,Poland,Europe,52.23,21.01
+Washington,IAD,United States,Americas,38.91,-77.04
+Wellington,WLG,New Zealand,Oceania,-41.29,174.78
+Wuhan,WUH,China,Asia,30.59,114.3
+Xi'an,XIY,China,Asia,34.34,108.94
+Xiamen,XMN,China,Asia,24.48,118.09
+Yangon,RGN,Myanmar,Asia,16.87,96.16
+Yerevan,EVN,Armenia,Asia,40.18,44.51
+Zagreb,ZAG,Croatia,Europe,45.81,15.98
+Zanzibar,ZNZ,Tanzania,Middle East & Africa,-6.17,39.19
+Zurich,ZRH,Switzerland,Europe,47.38,8.54
